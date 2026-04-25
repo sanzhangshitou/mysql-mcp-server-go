@@ -96,4 +96,4 @@ MYSQL_QUERY_TIMEOUT_SECONDS=30
 
 ## 许可证
 
-MIT License
+[MIT License](LICENSE)
